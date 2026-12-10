@@ -1,14 +1,13 @@
-# Politique de confidentialité Android
+# Politique de confidentialité — Athar (Android)
 
-`index.html` est la page autonome destinée à GitHub Pages : français puis anglais,
-ancres, CSS embarqué, aucun script, police, image ou chargement externe automatique.
-Les liens externes sont de simples liens de navigation.
+`index.html` est la page autonome publiée sur GitHub Pages :
+https://younes-tsouli.github.io/istighfar-privacy/
 
-Éditeur : Younes Tsouli, particulier. Contact : younesdbusinessman@gmail.com.
-Le fichier source précédemment nommé `istighfar-privacy.html` a été replacé au
-chemin `index.html` demandé pour éviter deux politiques contradictoires.
+Français puis anglais, ancres, CSS embarqué, aucun script, police, image ou
+chargement externe automatique. Les liens externes sont de simples liens de navigation.
 
-À décider avant mise en ligne : date réelle à remplacer aux deux emplacements
-`[DATE DE PUBLICATION]` / `[PUBLICATION DATE]` ; URL publique GitHub Pages à confirmer
-et à renseigner dans EXPO_PUBLIC_PRIVACY_URL ainsi que dans Play Console.
-Aucune publication ou modification de configuration de l’application n’est effectuée.
+- Application : Athar (anciennement Istighfar), package Google Play `com.athar.mobile`.
+- Éditeur : Younes Tsouli, particulier. Contact : younesdbusinessman@gmail.com.
+- L'URL publique reste inchangée : elle est référencée par l'application
+  (`EXPO_PUBLIC_PRIVACY_URL`) et par la fiche Play Console.
+- Le nom du dépôt contient encore « istighfar » pour conserver cette URL.
